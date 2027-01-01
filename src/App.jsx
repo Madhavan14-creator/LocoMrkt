@@ -8,6 +8,17 @@ import CheckoutModal from "./components/CheckoutModal";
 
 const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
+// DEMO ONLY: made-up prices for items the server sends without one.
+const SAMPLE_PRICES = [
+  [/television|\btvs?\b|fridge|refrigerator|washing|\bacs?\b|laptop|macbook/i, 29999],
+  [/phone|galaxy|vivo|ipad|tablet/i, 14999],
+  [/sofa|bed|table|chair|wardrobe|furniture/i, 4999],
+  [/watch|earbuds|speaker|oven|grinder|cooktop|cooker/i, 1999],
+  [/shoe|boot|sneaker|sandal|shirt|kurta|saree|jeans|jacket|bag/i, 799],
+];
+const samplePrice = (name) =>
+  SAMPLE_PRICES.find(([pattern]) => pattern.test(name))?.[1] ?? 199;
+
 // Server vendors use vendorId + catalogue; the pages expect id + items.
 function normalizeVendor(v) {
   const id = v.id ?? v.vendorId ?? v._id;
@@ -16,6 +27,8 @@ function normalizeVendor(v) {
     (group.items || []).map((itemName, i) => ({
       id: `${id}-${g}-${i}`,
       itemName,
+      price: samplePrice(itemName),
+      storeName: v.name,
     }))
   );
   return {
@@ -260,7 +273,7 @@ function StoreDetailPage({
         <div>
           <h2 className="text-lg font-black text-white">Available Items & Services</h2>
           <span className="text-xs font-bold text-purple-400">
-            SHOWING {filteredItems.length} OF {storeItems.length} ITEMS
+            SHOWING {filteredItems.length} OF {storeItems.length} ITEMS · SAMPLE PRICES
           </span>
         </div>
 
