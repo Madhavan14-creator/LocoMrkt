@@ -1,1 +1,720 @@
-[]
+[
+  {
+    "vendorId": "VND-001",
+    "name": "MOBILE PLANET ಬೆಂಗಳೂರು",
+    "address": "No. 30, 12th Main Rd (along Dr. Rajkumar Rd), 6th Block, Rajajinagar, Bengaluru 560010",
+    "city": "Bengaluru",
+    "pincode": "560010",
+    "catalogue": [
+      {
+        "category": "Smartphones",
+        "items": [
+          "Apple iPhone 17 Pro Max (Indian & Global variants)",
+          "Samsung Galaxy S25 Ultra",
+          "Samsung Galaxy Z Flip 6",
+          "Vivo flagship series"
+        ]
+      },
+      {
+        "category": "Tablets & Computing",
+        "items": [
+          "Apple iPad Pro/Air",
+          "Samsung Galaxy Tab series",
+          "MacBooks"
+        ]
+      },
+      {
+        "category": "Mobile Accessories",
+        "items": [
+          "MagSafe chargers",
+          "tempered glass guards",
+          "fast-charging adapters",
+          "protective cases"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-002",
+    "name": "Unilet Electronic Store",
+    "address": "873, Modi Hospital Rd, West of Chord Rd, Stage 2, Basaveshwar Nagar, Bengaluru 560079",
+    "city": "Bengaluru",
+    "pincode": "560079",
+    "catalogue": [
+      {
+        "category": "Large Appliances",
+        "items": [
+          "4K Smart LED TVs",
+          "Front-Load Washing Machines",
+          "Double-Door Refrigerators",
+          "Split Inverter ACs"
+        ]
+      },
+      {
+        "category": "Personal Computing",
+        "items": [
+          "Windows Laptops",
+          "Smartwatches",
+          "True Wireless Earbuds"
+        ]
+      },
+      {
+        "category": "Kitchen Electronics",
+        "items": [
+          "Microwave ovens",
+          "mixer grinders",
+          "induction cooktops"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-003",
+    "name": "Jain Electronics – The Smartphone Hub",
+    "address": "Shop B3, Deepicas Residency Block-B, Nagavarapalya Main Rd, C.V. Raman Nagar, Bengaluru 560093",
+    "city": "Bengaluru",
+    "pincode": "560093",
+    "catalogue": [
+      {
+        "category": "Multi-Brand Smartphones",
+        "items": [
+          "Samsung",
+          "Xiaomi",
+          "OnePlus",
+          "Realme",
+          "and Motorola 5G smartphones"
+        ]
+      },
+      {
+        "category": "Tablets & Wearables",
+        "items": [
+          "Samsung Galaxy Tab A9+",
+          "Bluetooth neckbands",
+          "TWS earbuds",
+          "fitness bands"
+        ]
+      },
+      {
+        "category": "Power & Audio",
+        "items": [
+          "10",
+          "000mAh/20",
+          "000mAh power banks",
+          "braided USB-C cables",
+          "portable Bluetooth speakers"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-004",
+    "name": "Mobile Electronics World",
+    "address": "33, 1/3, 3rd Cross, Ayyappa Swamy Temple Rd, Nagasandra, Bengaluru 560004",
+    "city": "Bengaluru",
+    "pincode": "560004",
+    "catalogue": [
+      {
+        "category": "Audio Gear",
+        "items": [
+          "Branded TWS earbuds",
+          "wired earphones",
+          "mini wireless speakers"
+        ]
+      },
+      {
+        "category": "Mobile Protection",
+        "items": [
+          "Silicone/leather back covers",
+          "privacy screen protectors",
+          "camera lens rings"
+        ]
+      },
+      {
+        "category": "Charging & Car Tech",
+        "items": [
+          "GaN fast wall chargers",
+          "car mobile holders",
+          "OTG adapters"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-005",
+    "name": "Vardhaman Electronics Since 1984",
+    "address": "116, MS Ln, near Nagarathpet Main Road, S.P. Road Cross, Bengaluru 560002",
+    "city": "Bengaluru",
+    "pincode": "560002",
+    "catalogue": [
+      {
+        "category": "Televisions",
+        "items": [
+          "LG 32\" HD Smart LED (32LB650)",
+          "LG 43\" 4K UHD (NU875)",
+          "LG 55\" 4K Smart (55UA831)",
+          "Samsung 55\" Mini LED (55M80)"
+        ]
+      },
+      {
+        "category": "Cooling & Laundry",
+        "items": [
+          "Side-by-Side Refrigerators",
+          "Convertible Refrigerators",
+          "Top-Load Washing Machines",
+          "Dishwashers"
+        ]
+      },
+      {
+        "category": "Home Lighting",
+        "items": [
+          "Bulk LED panel lights",
+          "smart bulbs",
+          "and ceiling light fittings"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-006",
+    "name": "Just Brands Bangalore",
+    "address": "80/A, 4th Cross, Kalyan HBCS Layout, Hampi Nagar, RPC Layout, Vijayanagar, Bengaluru 560104",
+    "city": "Bengaluru",
+    "pincode": "560104",
+    "catalogue": [
+      {
+        "category": "Apparel",
+        "items": [
+          "Men’s casual shirts",
+          "denim jeans",
+          "winter jackets",
+          "women’s tops",
+          "ethnic kurtas",
+          "and kurta sets"
+        ]
+      },
+      {
+        "category": "Footwear",
+        "items": [
+          "Casual sneakers",
+          "slip-ons",
+          "sandals",
+          "and athletic shoes"
+        ]
+      },
+      {
+        "category": "Fashion Accessories",
+        "items": [
+          "Sunglasses",
+          "analog watches",
+          "leather belts",
+          "and crossbody bags"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-007",
+    "name": "Brand Bazaar Fashions",
+    "address": "No. 133, Ground Floor, near Halasuru Metro Station, Old Madras Rd, Halasuru, Bengaluru 560008",
+    "city": "Bengaluru",
+    "pincode": "560008",
+    "catalogue": [
+      {
+        "category": "Footwear",
+        "items": [
+          "Puma running shoes",
+          "walking shoes",
+          "ankle-high sneakers",
+          "and sports trainers"
+        ]
+      },
+      {
+        "category": "Activewear & Casuals",
+        "items": [
+          "Graphic T-shirts",
+          "hooded jackets",
+          "athletic shorts",
+          "and track pants"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-008",
+    "name": "Fashion Land",
+    "address": "141, Valmiki Main Rd (Ganesh Temple Rd), near Sukh Sagar Hotel, Jal Vayu Vihar, Kammanahalli, Bengaluru 560084",
+    "city": "Bengaluru",
+    "pincode": "560084",
+    "catalogue": [
+      {
+        "category": "Women’s Boots",
+        "items": [
+          "Genuine leather & suede ankle boots",
+          "Chelsea boots",
+          "knee-high boots",
+          "and thigh-high boots"
+        ]
+      },
+      {
+        "category": "Men’s Footwear",
+        "items": [
+          "Leather loafers",
+          "monk-strap dress shoes",
+          "formal oxfords",
+          "moccasins",
+          "and casual lace-ups"
+        ]
+      },
+      {
+        "category": "Leather Goods",
+        "items": [
+          "Leather belts",
+          "bifold wallets",
+          "and sling bags"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-009",
+    "name": "Premji Fashion – Footwear, Clothing & Accessories",
+    "address": "1st & 2nd Floor, No. 14/3, 1st Main Rd, Brahmapuram, Ramachandrapuram, Srirampura, Bengaluru 560021",
+    "city": "Bengaluru",
+    "pincode": "560021",
+    "catalogue": [
+      {
+        "category": "Men’s Clothing",
+        "items": [
+          "Formal cotton shirts",
+          "printed casual shirts",
+          "chinos",
+          "and denim trousers"
+        ]
+      },
+      {
+        "category": "Footwear & Extras",
+        "items": [
+          "Daily-wear sandals",
+          "formal shoes",
+          "socks",
+          "and leather belts"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-010",
+    "name": "Feet Fashion",
+    "address": "51, 7th Main Rd, New Extension, NS Palya, BTM Layout 2nd Stage, Bengaluru 560076",
+    "city": "Bengaluru",
+    "pincode": "560076",
+    "catalogue": [
+      {
+        "category": "Men’s & Women’s Footwear",
+        "items": [
+          "Ethnic kolhapuris",
+          "block heels",
+          "flat sandals",
+          "canvas sneakers",
+          "and formal shoes"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-011",
+    "name": "Infinia Home And Kitchen",
+    "address": "68, Tippu Sultan Palace Rd, Chamrajpet, Bengaluru 560018",
+    "city": "Bengaluru",
+    "pincode": "560018",
+    "catalogue": [
+      {
+        "category": "Smart Kitchen Appliances",
+        "items": [
+          "Multi-functional air fryers",
+          "built-in glass hobs",
+          "chimneys",
+          "OTG ovens",
+          "and wet grinders"
+        ]
+      },
+      {
+        "category": "Cookware",
+        "items": [
+          "PNB Kitchenmate Triply stainless steel kadhais",
+          "frypans",
+          "pressure cookers",
+          "and cast-iron skillets"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-012",
+    "name": "Maharaja Kitchen Gallery",
+    "address": "Maruthi Elite Building, 11, 8th Cross Rd, Malleshwaram, Bengaluru 560003",
+    "city": "Bengaluru",
+    "pincode": "560003",
+    "catalogue": [
+      {
+        "category": "Utensils & Metalware",
+        "items": [
+          "Stainless steel dinner sets",
+          "copper water bottles",
+          "brass pooja/cooking vessels",
+          "and aluminum cookware"
+        ]
+      },
+      {
+        "category": "Small Appliances",
+        "items": [
+          "Mixer grinders",
+          "electric kettles",
+          "toasters",
+          "and gas stoves"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-013",
+    "name": "Raj Guru Kitchen World (Prestige & Bergner Gallery)",
+    "address": "54/9, 14th Main Rd, Water Tank, Athiguppe, near Chandra Layout, 2nd Stage, Vijayanagar, Bengaluru 560040",
+    "city": "Bengaluru",
+    "pincode": "560040",
+    "catalogue": [
+      {
+        "category": "Prestige & Bergner Cookware",
+        "items": [
+          "Tri-ply pressure cookers",
+          "non-stick granite cookware sets",
+          "induction bases",
+          "and flasks"
+        ]
+      },
+      {
+        "category": "Appliances",
+        "items": [
+          "Juicer-mixer-grinders",
+          "sandwich makers",
+          "and water purifiers"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-014",
+    "name": "Dream Home – Kitchen Appliances Showroom",
+    "address": "No. 301/1, Between 16th & 17th Cross, Sampige Rd, Malleshwaram, Bengaluru 560003",
+    "city": "Bengaluru",
+    "pincode": "560003",
+    "catalogue": [
+      {
+        "category": "Modular Kitchen Hardware",
+        "items": [
+          "Auto-clean kitchen chimneys",
+          "3-burner/4-burner gas stoves",
+          "built-in microwaves",
+          "and dishwashers"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-015",
+    "name": "The Purple Turtles",
+    "address": "128, 1st Main Rd, Paramahansa Yogananda Rd, Indiranagar Stage 2, Bengaluru 560071",
+    "city": "Bengaluru",
+    "pincode": "560071",
+    "catalogue": [
+      {
+        "category": "Lighting & Furniture",
+        "items": [
+          "Designer pendant lamps",
+          "floor lamps",
+          "accent armchairs",
+          "coffee tables",
+          "and decorative wall mirrors"
+        ]
+      },
+      {
+        "category": "Home Accents",
+        "items": [
+          "Ceramic planters",
+          "tabletop sculptures",
+          "and brass candle holders"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-016",
+    "name": "Tesor Home Decor Store",
+    "address": "2612, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+    "city": "Bengaluru",
+    "pincode": "560102",
+    "catalogue": [
+      {
+        "category": "Soft Furnishings & Walls",
+        "items": [
+          "Designer curtain fabrics",
+          "cushion covers",
+          "textured wallpapers",
+          "and area rugs"
+        ]
+      },
+      {
+        "category": "Furniture & Artifacts",
+        "items": [
+          "Custom upholstered sofas",
+          "wooden cots",
+          "brass figurines",
+          "and wall clocks"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-017",
+    "name": "Freedom Tree Design Store",
+    "address": "House No. 575, 9th A Main Rd, Stage 1, Indiranagar, Bengaluru 560038",
+    "city": "Bengaluru",
+    "pincode": "560038",
+    "catalogue": [
+      {
+        "category": "Solid Wood Furniture",
+        "items": [
+          "Teak wood beds",
+          "dining tables",
+          "upholstered sofas",
+          "and bar cabinets"
+        ]
+      },
+      {
+        "category": "Tableware & Decor",
+        "items": [
+          "Hand-glazed ceramic dinnerware",
+          "printed bedsheets",
+          "throw pillows",
+          "and vibrant wall art"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-018",
+    "name": "Nestasia – Home & Decor Store",
+    "address": "2nd Floor, Mantri Square Mall, No. 1, Sampige Rd, Malleshwaram, Bengaluru 560003",
+    "city": "Bengaluru",
+    "pincode": "560003",
+    "catalogue": [
+      {
+        "category": "Dining & Serveware",
+        "items": [
+          "Ceramic ramen bowls",
+          "platter sets",
+          "glass drinkware",
+          "and coffee mugs"
+        ]
+      },
+      {
+        "category": "Decor & Organization",
+        "items": [
+          "Artificial indoor plants",
+          "woven storage baskets",
+          "photo frames",
+          "and scented candles"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-019",
+    "name": "Balaji Stationery and Sports",
+    "address": "Laggere Main Rd, Hegganahalli, Narasimhaswamy Nagar, Laggere, Bengaluru 560058",
+    "city": "Bengaluru",
+    "pincode": "560058",
+    "catalogue": [
+      {
+        "category": "Books & Stationery",
+        "items": [
+          "NCERT & Karnataka PUC textbooks",
+          "NEET/banking exam guides",
+          "spiral notebooks",
+          "journals",
+          "and gel pen sets"
+        ]
+      },
+      {
+        "category": "Sports Equipment",
+        "items": [
+          "Cricket bats",
+          "badminton rackets",
+          "shuttlecocks",
+          "footballs",
+          "skipping ropes",
+          "and hula hoops"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-020",
+    "name": "Shree Balaji Books & Stationers",
+    "address": "Cellar Floor, Shree Krishna Avenue, 10, Avenue Rd, near State Bank of Mysore, Cubbonpete, Bengaluru 560002",
+    "city": "Bengaluru",
+    "pincode": "560002",
+    "catalogue": [
+      {
+        "category": "Art & Craft Supplies",
+        "items": [
+          "Acrylic/watercolor paint sets",
+          "sketchbooks",
+          "canvas boards",
+          "craft glues",
+          "and origami paper"
+        ]
+      },
+      {
+        "category": "Office & School Essentials",
+        "items": [
+          "File folders",
+          "sticky notes",
+          "geometry boxes",
+          "desk organizers",
+          "and permanent markers"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-021",
+    "name": "Ratnaakar Impex",
+    "address": "6th Floor, Luciya City Center, 6/2, Old Taluk Cutchery Rd, Nagarathpete, Bengaluru 560002",
+    "city": "Bengaluru",
+    "pincode": "560002",
+    "catalogue": [
+      {
+        "category": "Toys & Collectibles",
+        "items": [
+          "1:16 RC Drift Cars",
+          "12V Battery Ride-On Jeeps",
+          "die-cast scale model cars",
+          "plush toys",
+          "and board puzzles"
+        ]
+      },
+      {
+        "category": "School Gear",
+        "items": [
+          "14\" character school bags",
+          "chest sling bags",
+          "pop-it notebooks",
+          "and novelty pencil pouches"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-022",
+    "name": "The Organic World",
+    "address": "No. 37/1C, Ground Floor, 2nd Block, 2nd Main Rd, 36th Cross Rd (opp. Wow Pizza), Rajajinagar, Bengaluru 560010",
+    "city": "Bengaluru",
+    "pincode": "560010",
+    "catalogue": [
+      {
+        "category": "Organic Staples",
+        "items": [
+          "Unpolished millets",
+          "organic pulses",
+          "cold-pressed groundnut/coconut oils",
+          "and chemical-free almonds & cashews"
+        ]
+      },
+      {
+        "category": "Fresh & Home Care",
+        "items": [
+          "Organic fruits/vegetables",
+          "healthy baked snacks",
+          "plant-based floor cleaners",
+          "and herbal soaps"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-023",
+    "name": "Parisara Organic Junction",
+    "address": "No. 51, Behind Sri Krishna Sweets, 7th Cross (between Sampige Rd & Margosa Rd), Malleshwaram, Bengaluru 560003",
+    "city": "Bengaluru",
+    "pincode": "560003",
+    "catalogue": [
+      {
+        "category": "Pantry & Farm Produce",
+        "items": [
+          "Country eggs",
+          "heirloom rice varieties",
+          "organic jaggery",
+          "cold-pressed oils",
+          "and millet snacks"
+        ]
+      },
+      {
+        "category": "Ayurveda & Personal Care",
+        "items": [
+          "Herbal shampoos",
+          "handmade soaps",
+          "gardening seeds",
+          "and Ayurvedic wellness powders"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-024",
+    "name": "Organic Mandya Farmers Market",
+    "address": "Sampige Rd, Vyalikaval, Kodandarampura, Malleshwaram, Bengaluru 560003",
+    "city": "Bengaluru",
+    "pincode": "560003",
+    "catalogue": [
+      {
+        "category": "Farm-Direct Groceries",
+        "items": [
+          "Ragi flour",
+          "organic pulses",
+          "A2 ghee",
+          "forest honey",
+          "cold-pressed sesame oil",
+          "and organic spices"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "VND-025",
+    "name": "Vaibhav Stores",
+    "address": "F3, Nagarathpet Main Rd, above ICICI Bank, Bengaluru 560002",
+    "city": "Bengaluru",
+    "pincode": "560002",
+    "catalogue": [
+      {
+        "category": "Personal Grooming Appliances",
+        "items": [
+          "WAHL hair clippers/trimmers",
+          "VEGA hair shavers",
+          "2500W hair dryers",
+          "and ceramic hair straighteners"
+        ]
+      },
+      {
+        "category": "Skincare & Cosmetics",
+        "items": [
+          "Facial kits",
+          "roll-on wax heaters",
+          "hair serums",
+          "and salon-grade shampoos"
+        ]
+      }
+    ]
+  }
+]
