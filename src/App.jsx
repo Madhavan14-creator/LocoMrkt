@@ -8,6 +8,25 @@ import CheckoutModal from "./components/CheckoutModal";
 
 const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
+// Server vendors use vendorId + catalogue; the pages expect id + items.
+function normalizeVendor(v) {
+  const id = v.id ?? v.vendorId ?? v._id;
+  if (Array.isArray(v.items)) return { ...v, id };
+  const items = (v.catalogue || []).flatMap((group, g) =>
+    (group.items || []).map((itemName, i) => ({
+      id: `${id}-${g}-${i}`,
+      itemName,
+    }))
+  );
+  return {
+    ...v,
+    id,
+    items,
+    category: v.category || v.catalogue?.[0]?.category,
+    location: v.location || v.address,
+  };
+}
+
 // Fallback seed data (ready to swap with GET /api/vendors)
 const INITIAL_VENDORS = [
   {
@@ -266,10 +285,12 @@ function StoreDetailPage({
               >
                 <div>
                   <h3 className="font-bold text-white text-sm">{item.itemName}</h3>
-                  <p className="text-red-400 font-black text-sm mt-1">₹{item.price}</p>
+                  <p className="text-red-400 font-black text-sm mt-1">
+                    {item.price != null ? `₹${item.price}` : "Price on request"}
+                  </p>
                 </div>
 
-                {qty === 0 ? (
+                {item.price == null ? null : qty === 0 ? (
                   <button
                     onClick={() => onUpdateQuantity(item, 1)}
                     className="bg-red-600 hover:bg-red-700 text-white text-xs font-black px-4 py-2 rounded-lg transition cursor-pointer"
@@ -493,7 +514,7 @@ export default function App() {
       .then((res) => (res.ok ? res.json() : INITIAL_VENDORS))
       .then((data) => {
         if (active && Array.isArray(data) && data.length > 0) {
-          setVendors(data);
+          setVendors(data.map(normalizeVendor));
         } else if (active) {
           setVendors(INITIAL_VENDORS);
         }
