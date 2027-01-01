@@ -1,4 +1,4 @@
-﻿import React, { useState } from "react";
+import React, { useState } from "react";
 
 export default function CheckoutModal({ isOpen, onClose, cart, onCompleteOrder, apiBase = "http://localhost:5000" }) {
   const [paymentMethod, setPaymentMethod] = useState("COD");
@@ -8,7 +8,6 @@ export default function CheckoutModal({ isOpen, onClose, cart, onCompleteOrder, 
   if (!isOpen) return null;
 
   const subtotal = cart.reduce((acc, item) => acc + item.price * item.quantity, 0);
-  const orderId = "LCO-" + Math.floor(100000 + Math.random() * 900000);
 
   async function handleConfirmOrder() {
     setIsSubmitting(true);
@@ -27,7 +26,8 @@ export default function CheckoutModal({ isOpen, onClose, cart, onCompleteOrder, 
         const data = await res.json().catch(() => ({}));
         throw new Error(data.error || `HTTP ${res.status}`);
       }
-      onCompleteOrder();
+      const data = await res.json();
+      onCompleteOrder(data.order);
     } catch (err) {
       setError(err.message || "Failed to place order");
     } finally {
@@ -52,7 +52,7 @@ export default function CheckoutModal({ isOpen, onClose, cart, onCompleteOrder, 
           <div className="flex justify-between items-center text-xs text-gray-400 bg-gray-950 p-3 rounded-xl border border-gray-800">
             <div>
               <span className="text-[10px] uppercase font-bold block text-gray-500">Order ID</span>
-              <span className="font-mono text-white font-bold">{orderId}</span>
+              <span className="text-white font-bold">Assigned on confirm</span>
             </div>
             <div className="text-right">
               <span className="text-[10px] uppercase font-bold block text-gray-500">Delivery Status</span>
@@ -114,6 +114,13 @@ export default function CheckoutModal({ isOpen, onClose, cart, onCompleteOrder, 
 
         {/* Actions */}
         <div className="p-4 bg-gray-950 border-t border-gray-800">
+          <button
+            type="button"
+            onClick={onClose}
+            className="w-full py-2 mb-2 text-gray-400 hover:text-white font-bold text-xs"
+          >
+            Cancel
+          </button>
           <button
             type="button"
             disabled={isSubmitting}
