@@ -172,7 +172,6 @@ function StoreDetailPage({
 const filteredItems = (store?.items || []).filter((item) =>
   (item?.itemName || "").toLowerCase().includes((itemQuery || "").toLowerCase())
 );
-```[cite: 3]
 
   const handleReviewSubmit = (e) => {
     e.preventDefault();
