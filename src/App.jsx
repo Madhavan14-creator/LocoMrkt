@@ -279,4 +279,4 @@ function StoreDetailPage({
                 ) : (
                   <div className="flex items-center gap-2 bg-gray-950 border border-purple-800/60 rounded-lg px-2 py-1">
                     <button
-                      onClick={() => onUpdateQuantity(item
+                      onClick={() => onUpdateQuantity(item)
