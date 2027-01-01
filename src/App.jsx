@@ -1,4 +1,5 @@
-﻿import React, { useState, useEffect } from "react";
+﻿<ErrorBoundary>
+import React, { useState, useEffect } from "react";
 import { Routes, Route, Link, useParams, useNavigate } from "react-router";
 import Navbar from "./components/Navbar";
 import SearchBar from "./components/SearchBar";
@@ -788,3 +789,4 @@ export default function App() {
     </div>
   );
 } 
+</ErrorBoundary>
