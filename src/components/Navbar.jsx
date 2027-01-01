@@ -7,9 +7,11 @@ export default function Navbar({ cartCount, onOpenCart }) {
         
         {/* Brand Logo */}
         <div className="flex items-center space-x-3">
-          <div className="w-9 h-9 bg-gradient-to-br from-red-600 to-purple-800 rounded-xl flex items-center justify-center font-black text-white text-lg shadow-lg shadow-red-900/40">
-            L
-          </div>
+          <img
+  src="/logo.png"
+  alt="LocoMrkt Logo"
+  className="w-10 h-10 rounded-xl object-cover"
+/>
           <div>
             <h1 className="text-lg font-black text-white tracking-tight flex items-center gap-1.5">
               LocoMrkt
