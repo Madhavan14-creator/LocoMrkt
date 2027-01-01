@@ -3,7 +3,7 @@ import React from "react";
 export default class ErrorBoundary extends React.Component {
   constructor(props) {
     super(props);
-    this.state = { error: null, info: null };
+    this.state = { error: null, componentStack: "" };
   }
 
   static getDerivedStateFromError(error) {
@@ -11,16 +11,18 @@ export default class ErrorBoundary extends React.Component {
   }
 
   componentDidCatch(error, info) {
-    console.error("Store crash:", error, info.componentStack);
-    this.setState({ info });
+    this.setState({ componentStack: info?.componentStack || "" });
   }
 
   render() {
     if (this.state.error) {
       return (
-        <div style={{ padding: 24 }}>
-          <h2>Something went wrong loading this store.</h2>
-          <pre>{this.state.error.message}</pre>
+        <div style={{ padding: 24, fontFamily: "sans-serif" }}>
+          <h2>Store page failed to render</h2>
+          <p>{this.state.error.message}</p>
+          <pre style={{ whiteSpace: "pre-wrap", fontSize: 12 }}>
+            {this.state.componentStack}
+          </pre>
         </div>
       );
     }
