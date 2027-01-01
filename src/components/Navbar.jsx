@@ -8,7 +8,7 @@ export default function Navbar({ cartCount, onOpenCart }) {
         {/* Brand Logo */}
         <div className="flex items-center space-x-3">
           <img
-  src="/logo.png"
+  src="/Logo.png"
   alt="LocoMrkt Logo"
   className="w-10 h-10 rounded-xl object-cover"
 />
